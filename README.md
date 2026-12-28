@@ -1,12 +1,9 @@
 # 05. Kinematics Lab: Why Robots Get Lost
 
-**Topic:** Kinematics | **Level:** Medium | **Type:** Simulation | **ROS 2 Humble, Ubuntu 22.04**
+**Topic:** Kinematics | **Type:** Simulation | **ROS 2 Humble, Ubuntu 22.04**
 
 The maths that turns "go forward and turn" into left and right wheel speeds, and back. It then shows odometry drift when wheel sizes are 2-3% wrong.
 
-<!-- Record your demo, save it as docs/media/p05_diff_drive_kinematics.gif, then remove this comment line and the one below:
-![demo](../../docs/media/p05_diff_drive_kinematics.gif)
--->
 
 ## The idea in simple words
 
@@ -79,14 +76,3 @@ p05_diff_drive_kinematics/
     └── test_kinematics.py
 ```
 
-## Record the demo
-
-Record the two lines moving apart, then explain that this is why robots need SLAM.
-
-## My results
-
-_Fill this in after you run it: what worked, one number you measured, one problem you solved._
-
-## Next step
-
-Add wheel slip as random noise.
